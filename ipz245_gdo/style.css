@@ -97,3 +97,28 @@ body {
   line-height: 1.6;
   color: #4b5563;
 }
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.author {
+  text-align: center;
+}
+
+.author img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+}
+
+.author p {
+  margin-top: 10px;
+  color: white;
+  font-weight: bold;
+}
