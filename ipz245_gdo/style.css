@@ -5,7 +5,7 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #f4f6fb;
+  background: #eef2ff;
   color: #1f2937;
 }
 
@@ -30,7 +30,7 @@ body {
 
 .header h1 {
   margin: 0;
-  font-size: 40px;
+  font-size: 42px;
 }
 
 .subtitle {
@@ -42,7 +42,7 @@ body {
 .news-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 20px;
+  gap: 24px;
   padding: 28px 0 40px;
 }
 
